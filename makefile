@@ -2,7 +2,7 @@ OBJS	= main.o lib/grid.o lib/colors.o lib/Position.o lib/blocks.o lib/Block.o li
 SOURCE	= main.cpp lib/grid.cpp lib/colors.cpp lib/Position.cpp lib/blocks.cpp lib/Block.cpp lib/game.cpp
 OUT	= main
 FLAGS	= -g -c -Wall
-LFLAGS	= -lraylib
+LFLAGS	=  -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 CC	= g++
 
 all:	main
